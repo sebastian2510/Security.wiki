@@ -69,3 +69,11 @@ Testdata: Email, Password
 Forventet resultat: En bruger kan ikke oprettes uden at overholde alle adgangskodekrav.  
 Faktisk resultat: ______________  
 Godkendt: [Ja/Nej]  
+
+Testcase ID: TC-009  
+Test Navn: Ugyldig bruger   
+Test Beskrivelse: Test om en bruger kan logge ind, hvis mailen ikke findes.  
+Testdata: Email, Password  
+Forventet resultat: Brugeren kan ikke logged ind på.  
+Faktisk resultat: ______________  
+Godkendt: [Ja/Nej]  
