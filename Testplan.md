@@ -74,6 +74,6 @@ Testcase ID: TC-009
 Test Navn: Ugyldig bruger   
 Test Beskrivelse: Test om en bruger kan logge ind, hvis mailen ikke findes.  
 Testdata: Email, Password  
-Forventet resultat: Brugeren kan ikke logged ind på.  
+Forventet resultat: Brugeren kan ikke logged ind.  
 Faktisk resultat: ______________  
 Godkendt: [Ja/Nej]  
